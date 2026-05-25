@@ -1,0 +1,129 @@
+/* 전체 화면 스타일 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6ff;
+    margin: 0;
+    padding: 0;
+}
+
+/* 전체 내용을 감싸는 박스 */
+.container {
+    width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+}
+
+/* 상단 제목 영역 */
+.main-header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* 큰 제목 */
+h1 {
+    font-size: 36px;
+    color: white;
+}
+
+/* 부제목 */
+.subtitle {
+    font-size: 18px;
+    color: #dbeafe;
+    font-style: italic;
+}
+
+/* 각 섹션 제목 */
+h2 {
+    color: #1e40af;
+    background-color: #e0ecff;
+    padding: 10px;
+    border-left: 6px solid #1e3a8a;
+}
+
+/* 프로필 사진 */
+.profile-img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #1e3a8a;
+    display: block;
+    margin: 20px auto;
+}
+
+/* 소개 문장 */
+.intro-text {
+    font-size: 18px;
+    color: #222222;
+    line-height: 1.8;
+    background-color: #fff7d6;
+    padding: 15px;
+}
+
+/* 이탤릭 문장 */
+.italic-text {
+    font-style: italic;
+    font-size: 20px;
+    color: #b91c1c;
+    background-color: #ffe4e6;
+    padding: 12px;
+    text-align: center;
+}
+
+/* 테이블 스타일 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+/* 테이블 셀 스타일 */
+th, td {
+    border: 1px solid #777777;
+    padding: 12px;
+    text-align: center;
+}
+
+/* 테이블 제목 행 */
+th {
+    background-color: #1e3a8a;
+    color: white;
+    font-size: 18px;
+}
+
+/* 테이블 내용 */
+td {
+    background-color: #f8fafc;
+    color: #333333;
+    font-size: 16px;
+}
+
+/* 유튜브 영역 */
+.youtube-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.video-text {
+    color: #444444;
+    font-size: 17px;
+}
+
+/* 하단 영역 */
+footer {
+    margin-top: 40px;
+    text-align: center;
+    background-color: #f1f5f9;
+    padding: 25px;
+}
+
+/* 검색엔진 로고 */
+.search-logo {
+    width: 160px;
+    margin: 15px;
+    cursor: pointer;
+}

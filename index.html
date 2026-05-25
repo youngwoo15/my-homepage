@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>나의 개인 홈페이지</title>
+
+    <!-- 별도의 CSS 파일 연결 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="main-header">
+            <h1>나의 개인 홈페이지</h1>
+            <p class="subtitle">Computer Science Student Portfolio</p>
+        </header>
+
+        <section class="profile-section">
+            <h2>소개</h2>
+
+            <!-- 본인 사진 -->
+            <img src="profile.jpg" alt="본인 사진" class="profile-img">
+
+            <p class="intro-text">
+                안녕하세요. 저는 컴퓨터공학과 4학년 이영우입니다.
+                공기업에 관심이 있으며,
+                공기업 전산직 취업이 현재의 목표입니다.
+            </p>
+
+            <p class="italic-text">
+                "꾸준히 배우고 직접 구현하며 성장하는 개발자가 되고 싶습니다."
+            </p>
+        </section>
+
+        <section class="table-section">
+            <h2>개인 소개 표</h2>
+
+            <table>
+                <tr>
+                    <th>구분</th>
+                    <th>내용</th>
+                </tr>
+                <tr>
+                    <td>전공</td>
+                    <td>컴퓨터공학과</td>
+                </tr>
+                <tr>
+                    <td>관심 분야</td>
+                    <td>웹 개발, 데이터베이스, 알고리즘, 인공지능</td>
+                </tr>
+                <tr>
+                    <td>사용 가능 언어</td>
+                    <td>HTML, CSS, Java, Python, C</td>
+                </tr>
+                <tr>
+                    <td>목표</td>
+                    <td>문제를 분석하고 해결할 수 있는 실무형 개발자</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="youtube-section">
+            <h2>좋아하는 YouTube 영상</h2>
+            <p class="video-text">제가 좋아하는 영상을 홈페이지 안에서 바로 볼 수 있도록 연결했습니다.</p>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/bClgGbYfeWE?si=p6O_W4TVm3S_EuzG"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <footer>
+            <h2>검색엔진 바로가기</h2>
+            <p>아래 이미지를 클릭하면 해당 검색엔진으로 이동합니다.</p>
+
+            <a href="https://www.google.com" target="_blank">
+                <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png"
+                     alt="Google 바로가기" class="search-logo">
+            </a>
+
+            <a href="https://www.naver.com" target="_blank">
+                <img src="naver.jpg" alt="Naver 바로가기" class="search-logo">
+            </a>
+        </footer>
+
+    </div>
+
+</body>
+</html>
